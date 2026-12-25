@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Конструктор трёхмерных сцен</title>
+    <link rel="icon" href="data:,">
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: #243344;
+            color: #fff;
+            font: 15px system-ui, sans-serif;
+            overflow: hidden
+        }
+
+        canvas {
+            display: block
+        }
+
+        #info {
+            position: fixed;
+            top: 18px;
+            left: 18px;
+            max-width: min(470px, calc(100vw - 300px));
+            padding: 14px 17px;
+            background: #142532e8;
+            border: 1px solid #bdcdd55c;
+            border-radius: 8px;
+            pointer-events: none
+        }
+
+        h1 {
+            font-size: 20px;
+            margin: 0 0 7px
+        }
+
+        p {
+            margin: 5px 0;
+            color: #e6f1f2
+        }
+
+        #status {
+            color: #ffd986
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container"></div>
+    <div id="info">
+        <h1>Конструктор трёхмерных сцен</h1>
+        <p id="help">Выбор: ЛКМ выделяет и перемещает объект.</p>
+        <p id="status" role="status">Сцена готова.</p>
+    </div>
+    <script src="js/lib/three.min.js"></script>
+    <script src="js/lib/DDSLoader.js"></script>
+    <script src="js/lib/MTLLoader.js"></script>
+    <script src="js/lib/OBJLoader.js"></script>
+    <script src="js/lib/GLTFLoader.js"></script>
+    <script src="js/lib/dat.gui.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
